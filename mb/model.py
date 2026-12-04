@@ -1,4 +1,4 @@
-"""MB-ITO noise predictor (ITO Fig. 2B): concat(x_0, noisy x_N, emb(N), emb(k)) -> MLP -> eps."""
+"""MB-ITO noise predictor: concat(x_0, noisy x_N, emb(N), emb(k)) -> MLP -> eps."""
 import torch
 from torch import nn
 

@@ -6,7 +6,7 @@ from torch import nn
 
 
 class Sinusoidal(nn.Module):
-    """ITO's PositionalEncoder (ito/model/embedding.py): cos/sin(x / length * r * pi), r = 0..dim/2-1."""
+    """ITO's PositionalEncoder: cos/sin(x / length * r * pi), r = 0..dim/2-1."""
 
     def __init__(self, dim, length):
         super().__init__()

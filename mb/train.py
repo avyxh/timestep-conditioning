@@ -33,7 +33,7 @@ os.makedirs(out, exist_ok=True)
 json.dump(vars(args), open(f"{out}/args.json", "w"), indent=2)
 
 data = LaggedPairs(args.data, "train", args.max_lag, args.fixed_lag)
-loader = torch.utils.data.DataLoader(data, batch_size=args.batch_size, shuffle=True, num_workers=2)
+loader = torch.utils.data.DataLoader(data, batch_size=args.batch_size, shuffle=True)
 model = MBITO(args.lag_emb, max_lag=args.max_lag).to(device)
 ddpm = DDPM(device=device)
 opt = torch.optim.Adam(model.parameters(), lr=args.lr)
