@@ -1,6 +1,6 @@
 # Timestep conditioning
 
-Minimal reproduction of ITO's Müller–Brown experiment
+Reproduction of ITO's Müller–Brown experiment
 ([Schreiner et al., 2023](https://arxiv.org/abs/2305.18046), [code](https://github.com/olsson-group/ito)),
 as a base for time-embedding ablations.
 
