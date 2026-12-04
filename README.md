@@ -27,9 +27,3 @@ python -m mb.evaluate --name stochastic --lag 100
 
 To add an ablation: write a module with signature `(dim, length)` whose forward maps a `(B,)` lag tensor to `(B, dim)`,
 add it to `EMBEDDINGS`, and train with `--lag_emb <name>`.
-
-## Choices not specified by the paper
-- γ = 1, step 1e-4, β = 1/450 (effective kT = 15).
-- Coordinates standardized with the train mean and one scalar std.
-- Training length (`--epochs 20`, cosine schedule over all epochs).
-- VAMP-2 features: one-hot k-means, 100 clusters fit on the train frames. Absolute gaps depend on this, so compare orderings, not numbers.
